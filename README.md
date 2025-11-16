@@ -1,4 +1,6 @@
-# Resize Players ![Dynamic XML Badge](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fraw.githubusercontent.com%2FOnys-0%2FResize-Players%2Fmain%2Fpom.xml&query=%2F%2F*%5Blocal-name()%3D'project'%5D%2F*%5Blocal-name()%3D'version'%5D&label=version)
+# Resize Players
+> **⚠️ This project is archived and no longer actively maintained.**
+
 Resize your or other players to your desired height! Allows reach to be affected as well.
 
 ## Commands
